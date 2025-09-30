@@ -1,0 +1,539 @@
+version = 1
+revision = 2
+requires-python = ">=3.12"
+
+[[package]]
+name = "annotated-types"
+version = "0.7.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/ee/67/531ea369ba64dcff5ec9c3402f9f51bf748cec26dde048a2f973a4eea7f5/annotated_types-0.7.0.tar.gz", hash = "md5:5c943b7c51b0b7dcadf46da4a99c84a1" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/78/b6/6307fbef88d9b5ee7421e68d78a9f162e0da4900bc5f5793f6d3d0e34fb8/annotated_types-0.7.0-py3-none-any.whl", hash = "md5:b132aea373e91e5a46e3b5425c9970e2" },
+]
+
+[[package]]
+name = "anthropic"
+version = "0.68.2"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "anyio" },
+    { name = "distro" },
+    { name = "docstring-parser" },
+    { name = "httpx" },
+    { name = "jiter" },
+    { name = "pydantic" },
+    { name = "sniffio" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/74/15/d2a072c346d41cda954130f5f9b222dbe86e230e6cea37b3804020422a3c/anthropic-0.68.2.tar.gz", hash = "md5:84f7312774f64bcd802475324e914232" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/93/e9/90c9b34f1048e66f4a8ef726f5cfcbff1b7a5757574ffb681a5499f5f874/anthropic-0.68.2-py3-none-any.whl", hash = "md5:65de564820706a5277ca2bb112347c4b" },
+]
+
+[[package]]
+name = "anyio"
+version = "4.11.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "idna" },
+    { name = "sniffio" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/c6/78/7d432127c41b50bccba979505f272c16cbcadcc33645d5fa3a738110ae75/anyio-4.11.0.tar.gz", hash = "md5:9bbd9262979f576a9023389e48204037" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/15/b3/9b1a8074496371342ec1e796a96f99c82c945a339cd81a8e73de28b4cf9e/anyio-4.11.0-py3-none-any.whl", hash = "md5:f059fd28d7617d9624a3922245bbb0ab" },
+]
+
+[[package]]
+name = "attrs"
+version = "25.3.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/5a/b0/1367933a8532ee6ff8d63537de4f1177af4bff9f3e829baf7331f595bb24/attrs-25.3.0.tar.gz", hash = "md5:173fe452e1fe986051d9bc194ed59525" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/77/06/bb80f5f86020c4551da315d78b3ab75e8228f89f0162f2c3a819e407941a/attrs-25.3.0-py3-none-any.whl", hash = "md5:a14ebc7e5f8ba18887b09460ada729e6" },
+]
+
+[[package]]
+name = "certifi"
+version = "2025.8.3"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/dc/67/960ebe6bf230a96cda2e0abcf73af550ec4f090005363542f0765df162e0/certifi-2025.8.3.tar.gz", hash = "md5:bb7ee7c24518dc4314ce7a83ca24263f" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl", hash = "md5:f9b6740cffcf397b47bc7fb7782b1354" },
+]
+
+[[package]]
+name = "click"
+version = "8.3.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/46/61/de6cd827efad202d7057d93e0fed9294b96952e188f7384832791c7b2254/click-8.3.0.tar.gz", hash = "md5:fa228744ff03a339957e847fb7890823" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/db/d3/9dcc0f5797f070ec8edf30fbadfb200e71d9db6b84d211e3b2085a7589a0/click-8.3.0-py3-none-any.whl", hash = "md5:dd99757a403a5728bb37a5cab4d46c83" },
+]
+
+[[package]]
+name = "colorama"
+version = "0.4.6"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz", hash = "md5:11fe1cbf8299798551ac88f824ea11c4" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl", hash = "md5:3fc7a89530d68d7ea231ebe779c0db9c" },
+]
+
+[[package]]
+name = "distro"
+version = "1.9.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/fc/f8/98eea607f65de6527f8a2e8885fc8015d3e6f5775df186e443e0964a11c3/distro-1.9.0.tar.gz", hash = "md5:c4eee99e1d05691230f223c37b895027" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl", hash = "md5:e2b4993079a16ee01c267fec7f79053d" },
+]
+
+[[package]]
+name = "docstring-parser"
+version = "0.17.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/b2/9d/c3b43da9515bd270df0f80548d9944e389870713cc1fe2b8fb35fe2bcefd/docstring_parser-0.17.0.tar.gz", hash = "md5:0bc69a706b2887320339acc395ee0a61" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/55/e2/2537ebcff11c1ee1ff17d8d0b6f4db75873e3b0fb32c2d4a2ee31ecb310a/docstring_parser-0.17.0-py3-none-any.whl", hash = "md5:95db69ffa617b9a59ea724a6b32c5b99" },
+]
+
+[[package]]
+name = "h11"
+version = "0.16.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz", hash = "md5:af51401a776fd654cfd98a197af9f21f" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl", hash = "md5:ab5835960dca6f63c9317c218f646e66" },
+]
+
+[[package]]
+name = "httpcore"
+version = "1.0.9"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "certifi" },
+    { name = "h11" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/06/94/82699a10bca87a5556c9c59b5963f2d039dbd239f25bc2a63907a05a14cb/httpcore-1.0.9.tar.gz", hash = "md5:5157e7240632c2984cfda1f7ac54dfc7" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl", hash = "md5:146bed42feef3884ed52b749db3b02ae" },
+]
+
+[[package]]
+name = "httpx"
+version = "0.28.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "anyio" },
+    { name = "certifi" },
+    { name = "httpcore" },
+    { name = "idna" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz", hash = "md5:774cf32b9cd94a44189fbe5871026664" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl", hash = "md5:7cb326b464b75a04aa57954631097aa4" },
+]
+
+[[package]]
+name = "httpx-sse"
+version = "0.4.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/6e/fa/66bd985dd0b7c109a3bcb89272ee0bfb7e2b4d06309ad7b38ff866734b2a/httpx_sse-0.4.1.tar.gz", hash = "md5:3aa97db09e754fb7f2986ec622f4c092" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/25/0a/6269e3473b09aed2dab8aa1a600c70f31f00ae1349bee30658f7e358a159/httpx_sse-0.4.1-py3-none-any.whl", hash = "md5:c453a1ec2658e871349533b217424fa0" },
+]
+
+[[package]]
+name = "idna"
+version = "3.10"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/f1/70/7703c29685631f5a7590aa73f1f1d3fa9a380e654b86af429e0934a32f7d/idna-3.10.tar.gz", hash = "md5:28448b00665099117b6daa9887812cc4" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl", hash = "md5:ce22685f1b296fb33e5fda362870685d" },
+]
+
+[[package]]
+name = "jiter"
+version = "0.11.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/9d/c0/a3bb4cc13aced219dd18191ea66e874266bd8aa7b96744e495e1c733aa2d/jiter-0.11.0.tar.gz", hash = "md5:d84b7d769d4f537a283fa296680b8d28" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ba/b5/3009b112b8f673e568ef79af9863d8309a15f0a8cdcc06ed6092051f377e/jiter-0.11.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "md5:97d6360e1b3788fa300d2915a087e7fa" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/fe/82/15514244e03b9e71e086bbe2a6de3e4616b48f07d5f834200c873956fb8c/jiter-0.11.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "md5:301a21e0e7dd61eced8178de35fce77e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/92/94/7a2e905f40ad2d6d660e00b68d818f9e29fb87ffe82774f06191e93cbe4a/jiter-0.11.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:d83844fff5cace6319cbf7795f47a965" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a8/9c/5791ed5bdc76f12110158d3316a7a3ec0b1413d018b41c5ed399549d3ad5/jiter-0.11.0-cp312-cp312-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:8089f205883f77db3a67f91513c26b19" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d4/7f/b7d82d77ff0d2cb06424141000176b53a9e6b16a1125525bb51ea4990c2e/jiter-0.11.0-cp312-cp312-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:f0917b04e12a620a73a4de7d250f88d6" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/42/44/10a1475d46f1fc1fd5cc2e82c58e7bca0ce5852208e0fa5df2f949353321/jiter-0.11.0-cp312-cp312-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:43e8b4ad30879f89acbe2b60fde050cb" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/9a/5f/0dc34563d8164d31d07bc09d141d3da08157a68dcd1f9b886fa4e917805b/jiter-0.11.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:9f622cca089da677c2a5c5fcae2bf5ed" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/f7/de/b68f32a4fcb7b4a682b37c73a0e5dae32180140cd1caf11aef6ad40ddbf2/jiter-0.11.0-cp312-cp312-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:51959375d6329e6a474778ab55dc5199" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/76/0a/c08c92e713b6e28972a846a81ce374883dac2f78ec6f39a0dad9f2339c3a/jiter-0.11.0-cp312-cp312-musllinux_1_1_aarch64.whl", hash = "md5:7bb9cc89816942681308cfee9f7b83b3" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/89/b5/4a283bec43b15aad54fcae18d951f06a2ec3f78db5708d3b59a48e9c3fbd/jiter-0.11.0-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "md5:28ff0b35eda8c11d4240b5bee719984e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/34/a5/f8bad793010534ea73c985caaeef8cc22dfb1fedb15220ecdf15c623c07a/jiter-0.11.0-cp312-cp312-win32.whl", hash = "md5:56df869dddc834ab721b9df6b6ede5cd" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ed/42/5823ec2b1469395a160b4bf5f14326b4a098f3b6898fbd327366789fa5d3/jiter-0.11.0-cp312-cp312-win_amd64.whl", hash = "md5:9f3e7daf8d47116e7b6ce5083d523d48" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/97/c4/d530e514d0f4f29b2b68145e7b389cbc7cac7f9c8c23df43b04d3d10fa3e/jiter-0.11.0-cp313-cp313-macosx_10_12_x86_64.whl", hash = "md5:8617e3e2c6b906284164834acc2b0bdb" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/7a/77/796a19c567c5734cbfc736a6f987affc0d5f240af8e12063c0fb93990ffa/jiter-0.11.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "md5:4647d7295ad76ec7b22ec4bb6ca9cac5" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/14/9c/824334de0b037b91b6f3fa9fe5a191c83977c7ec4abe17795d3cb6d174cf/jiter-0.11.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:2afa5a58ef1daf7d3bdd923e83da69b3" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a2/95/ed4feab69e6cf9b2176ea29d4ef9d01a01db210a3a2c8a31a44ecdc68c38/jiter-0.11.0-cp313-cp313-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:c671f092f1c45b510cc28a20d6f0032f" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/b5/0c/2ad00f38d3e583caba3909d95b7da1c3a7cd82c0aa81ff4317a8016fb581/jiter-0.11.0-cp313-cp313-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:f8279cd24193b6430664e0060d2f1202" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ea/8b/919b64cf3499b79bdfba6036da7b0cac5d62d5c75a28fb45bad7819e22f0/jiter-0.11.0-cp313-cp313-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:27cdba03985e5d457957a228ba90813d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/29/7f/8ebe15b6e0a8026b0d286c083b553779b4dd63db35b43a3f171b544de91d/jiter-0.11.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:7fe7d35dedf51d5552cfebc05e876a68" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/8e/64/332127cef7e94ac75719dda07b9a472af6158ba819088d87f17f3226a769/jiter-0.11.0-cp313-cp313-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:c0efaebadfd32887696a36a34008b87d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/20/c8/557b63527442f84c14774159948262a9d4fabb0d61166f11568f22fc60d2/jiter-0.11.0-cp313-cp313-musllinux_1_1_aarch64.whl", hash = "md5:97463958bd641383ef7514963fc38487" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/86/13/4164c819df4a43cdc8047f9a42880f0ceef5afeb22e8b9675c0528ebdccd/jiter-0.11.0-cp313-cp313-musllinux_1_1_x86_64.whl", hash = "md5:6be2fd88519ec2e84b22a9b6a482b06d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/fa/70/6e06929b401b331d41ddb4afb9f91cd1168218e3371972f0afa51c9f3c31/jiter-0.11.0-cp313-cp313-win32.whl", hash = "md5:e3d9c29bb8b266a792ec108d9a4c71e2" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/f4/0d/8185b8e15de6dce24f6afae63380e16377dd75686d56007baa4f29723ea1/jiter-0.11.0-cp313-cp313-win_amd64.whl", hash = "md5:b896e18a101dacb82c6146f2037c43fa" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/13/3a/d61707803260d59520721fa326babfae25e9573a88d8b7b9cb54c5423a59/jiter-0.11.0-cp313-cp313t-macosx_11_0_arm64.whl", hash = "md5:defce2ffe13ae823dd92fc60e43f9e53" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/cd/cc/c9f0eec5d00f2a1da89f6bdfac12b8afdf8d5ad974184863c75060026457/jiter-0.11.0-cp313-cp313t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:26208076b6d646687a04d0f785c866bf" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a6/87/fc632776344e7aabbab05a95a0075476f418c5d29ab0f2eec672b7a1f0ac/jiter-0.11.0-cp313-cp313t-win_amd64.whl", hash = "md5:b0dcc4cc01a12087fc98558e2c328847" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ee/3b/e7f45be7d3969bdf2e3cd4b816a7a1d272507cd0edd2d6dc4b07514f2d9a/jiter-0.11.0-cp314-cp314-macosx_10_12_x86_64.whl", hash = "md5:bca93de53f18724132c0bc7015dde51f" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/06/32/13e8e0d152631fcc1907ceb4943711471be70496d14888ec6e92034e2caf/jiter-0.11.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "md5:58b21e02923ac65c7ab9d1f6bebb3d67" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/0c/7e/abedd5b5a20ca083f778d96bba0d2366567fcecb0e6e34ff42640d5d7a18/jiter-0.11.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:2e96b100542ae89f101809faf5689cd3" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ac/e2/30d59bdc1204c86aa975ec72c48c482fee6633120ee9c3ab755e4dfefea8/jiter-0.11.0-cp314-cp314-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:af06ea526e213ce0361ec685cb423e8e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/fe/88/567288e0d2ed9fa8f7a3b425fdaf2cb82b998633c24fe0d98f5417321aa8/jiter-0.11.0-cp314-cp314-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:48ecdb71676179167a5d3ee9b673182a" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/18/6e/7b72d09273214cadd15970e91dd5ed9634bee605176107db21e1e4205eb1/jiter-0.11.0-cp314-cp314-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:36a553e50ad305cb816ab94148f43a36" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/58/52/4db456319f9d14deed325f70102577492e9d7e87cf7097bda9769a1fcacb/jiter-0.11.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:79d5455b967e798ba9d293140aad5e1c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ce/b4/433d5703c38b26083aec7a733eb5be96f9c6085d0e270a87ca6482cbf049/jiter-0.11.0-cp314-cp314-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:ac0109b68a86cb8c50845c65ea80b7ce" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c8/7a/a60bfd9c55b55b07c5c441c5085f06420b6d493ce9db28d069cc5b45d9f3/jiter-0.11.0-cp314-cp314-musllinux_1_1_aarch64.whl", hash = "md5:ddb309560bb847b82da91ab8ec1409df" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/2e/46/f8363e5ecc179b4ed0ca6cb0a6d3bfc266078578c71ff30642ea2ce2f203/jiter-0.11.0-cp314-cp314-musllinux_1_1_x86_64.whl", hash = "md5:6457bca153cd92a6e4af349295438cce" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/90/33/396083357d51d7ff0f9805852c288af47480d30dd31d8abc74909b020761/jiter-0.11.0-cp314-cp314-win32.whl", hash = "md5:09b8ea1821f00c4970cb5c973c6ab2fd" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e7/ab/eb06ca556b2551d41de7d03bf2ee24285fa3d0c58c5f8d95c64c9c3281b1/jiter-0.11.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "md5:523505537516dceeffc319bf0b114a89" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/af/22/7ab7b4ec3a1c1f03aef376af11d23b05abcca3fb31fbca1e7557053b1ba2/jiter-0.11.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:1ec8fd4a321e86bacad6b52a1bb7b63e" },
+]
+
+[[package]]
+name = "jsonschema"
+version = "4.25.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "attrs" },
+    { name = "jsonschema-specifications" },
+    { name = "referencing" },
+    { name = "rpds-py" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/74/69/f7185de793a29082a9f3c7728268ffb31cb5095131a9c139a74078e27336/jsonschema-4.25.1.tar.gz", hash = "md5:e33f133a5b56b9f9756b38065849c86f" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/bf/9c/8c95d856233c1f82500c2450b8c68576b4cf1c871db3afac5c34ff84e6fd/jsonschema-4.25.1-py3-none-any.whl", hash = "md5:b0f1d9abf090407e4dafd026bce97af3" },
+]
+
+[[package]]
+name = "jsonschema-specifications"
+version = "2025.4.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "referencing" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/bf/ce/46fbd9c8119cfc3581ee5643ea49464d168028cfb5caff5fc0596d0cf914/jsonschema_specifications-2025.4.1.tar.gz", hash = "md5:d3919602b067993ba584fb4fe1662b9d" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/01/0e/b27cdbaccf30b890c40ed1da9fd4a3593a5cf94dae54fb34f8a4b74fcd3f/jsonschema_specifications-2025.4.1-py3-none-any.whl", hash = "md5:228e6ee38058d79f9cbd0ca19e6bca3c" },
+]
+
+[[package]]
+name = "mcp"
+version = "1.15.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "anyio" },
+    { name = "httpx" },
+    { name = "httpx-sse" },
+    { name = "jsonschema" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "python-multipart" },
+    { name = "pywin32", marker = "sys_platform == 'win32'" },
+    { name = "sse-starlette" },
+    { name = "starlette" },
+    { name = "uvicorn", marker = "sys_platform != 'emscripten'" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/0c/9e/e65114795f359f314d7061f4fcb50dfe60026b01b52ad0b986b4631bf8bb/mcp-1.15.0.tar.gz", hash = "md5:bdf5edb8c52ca476d7efbd15cff3b987" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c9/82/4d0df23d5ff5bb982a59ad597bc7cb9920f2650278ccefb8e0d85c5ce3d4/mcp-1.15.0-py3-none-any.whl", hash = "md5:4a8510fe1b64a008df88d642b5021f1f" },
+]
+
+[[package]]
+name = "mcp-client"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "anthropic" },
+    { name = "mcp" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "anthropic", specifier = ">=0.68.2" },
+    { name = "mcp", specifier = ">=1.15.0" },
+    { name = "python-dotenv", specifier = ">=1.1.1" },
+]
+
+[[package]]
+name = "pydantic"
+version = "2.11.9"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "annotated-types" },
+    { name = "pydantic-core" },
+    { name = "typing-extensions" },
+    { name = "typing-inspection" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/ff/5d/09a551ba512d7ca404d785072700d3f6727a02f6f3c24ecfd081c7cf0aa8/pydantic-2.11.9.tar.gz", hash = "md5:40710323d4273536c49c73ca0fa6b1fc" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3e/d3/108f2006987c58e76691d5ae5d200dd3e0f532cb4e5fa3560751c3a1feba/pydantic-2.11.9-py3-none-any.whl", hash = "md5:d2fa21b18151238eddc930519eb24786" },
+]
+
+[[package]]
+name = "pydantic-core"
+version = "2.33.2"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/ad/88/5f2260bdfae97aabf98f1778d43f69574390ad787afb646292a638c923d4/pydantic_core-2.33.2.tar.gz", hash = "md5:b0d873418c930ff8021fd47478bbed76" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/18/8a/2b41c97f554ec8c71f2a8a5f85cb56a8b0956addfe8b0efb5b3d77e8bdc3/pydantic_core-2.33.2-cp312-cp312-macosx_10_12_x86_64.whl", hash = "md5:79f81766921f1153b858b5b11486a1b5" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a1/02/6224312aacb3c8ecbaa959897af57181fb6cf3a3d7917fd44d0f2917e6f2/pydantic_core-2.33.2-cp312-cp312-macosx_11_0_arm64.whl", hash = "md5:0b491265c5bf2f60325799e2a413fe95" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d6/46/6dcdf084a523dbe0a0be59d054734b86a981726f221f4562aed313dbcb49/pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:6f603b14c27e904456a7b12601ed77cc" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ec/6b/1ec2c03837ac00886ba8160ce041ce4e325b41d06a034adbef11339ae422/pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:d695b6911b898baae81e2fc0b85722fa" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/2d/1d/6bf34d6adb9debd9136bd197ca72642203ce9aaaa85cfcbfcf20f9696e83/pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:bc432c39b4c07567ceb4a24e8234e2d9" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e0/94/2bd0aaf5a591e974b32a9f7123f16637776c304471a0ab33cf263cf5591a/pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:ca1f10f6187dd1b84a1e3ad445b4b1e7" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/f9/41/4b043778cf9c4285d59742281a769eac371b9e47e35f98ad321349cc5d61/pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:d8a3bd3537d5dc549c6e2bc1cb594bd0" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/cb/d5/7bb781bf2748ce3d03af04d5c969fa1308880e1dca35a9bd94e1a96a922e/pydantic_core-2.33.2-cp312-cp312-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:1de10dfc9b04cce6a0d1162fcc55601f" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/fe/36/def5e53e1eb0ad896785702a5bbfd25eed546cdcf4087ad285021a90ed53/pydantic_core-2.33.2-cp312-cp312-musllinux_1_1_aarch64.whl", hash = "md5:011581f7c0209ff8fee51cf7ce6228d1" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/01/6c/57f8d70b2ee57fc3dc8b9610315949837fa8c11d86927b9bb044f8705419/pydantic_core-2.33.2-cp312-cp312-musllinux_1_1_armv7l.whl", hash = "md5:a9f4248705539bcf7c0112b08c38e1d5" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/27/b9/9c17f0396a82b3d5cbea4c24d742083422639e7bb1d5bf600e12cb176a13/pydantic_core-2.33.2-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "md5:4e7d3a7c5f85d51c278711bab8e94080" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/b0/6a/adf5734ffd52bf86d865093ad70b2ce543415e0e356f6cacabbc0d9ad910/pydantic_core-2.33.2-cp312-cp312-win32.whl", hash = "md5:3d1b63c4c5d28cbfe5f293440f5bffdc" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/43/e4/5479fecb3606c1368d496a825d8411e126133c41224c1e7238be58b87d7e/pydantic_core-2.33.2-cp312-cp312-win_amd64.whl", hash = "md5:608593d0ebf3be7fe6407ec7fe38de6c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/0d/24/8b11e8b3e2be9dd82df4b11408a67c61bb4dc4f8e11b5b0fc888b38118b5/pydantic_core-2.33.2-cp312-cp312-win_arm64.whl", hash = "md5:193898c6eeb7969ec05f12e3c3f43547" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/46/8c/99040727b41f56616573a28771b1bfa08a3d3fe74d3d513f01251f79f172/pydantic_core-2.33.2-cp313-cp313-macosx_10_12_x86_64.whl", hash = "md5:55c27bd13cc0141efe4e5e252efa87d1" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3a/cc/5999d1eb705a6cefc31f0b4a90e9f7fc400539b1a1030529700cc1b51838/pydantic_core-2.33.2-cp313-cp313-macosx_11_0_arm64.whl", hash = "md5:780f3d1df39cf69d0abd529a08374046" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/6f/5e/a0a7b8885c98889a18b6e376f344da1ef323d270b44edf8174d6bce4d622/pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:6d1640c4dd314420b77854008501e6ca" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3b/2a/953581f343c7d11a304581156618c3f592435523dd9d79865903272c256a/pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:17e9e6bf8e62da75049a82220e62ff9c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e6/55/f1a813904771c03a3f97f676c62cca0c0a4138654107c1b61f19c644868b/pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:ada790ad2a7133a7dffa492357b97def" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/aa/c3/053389835a996e18853ba107a63caae0b9deb4a276c6b472931ea9ae6e48/pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:767a0c657c5f6d5dd58eda5f9b6c23ac" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/eb/3c/f4abd740877a35abade05e437245b192f9d0ffb48bbbbd708df33d3cda37/pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:4e8a541e2a395a416c4be40781433035" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/59/a7/63ef2fed1837d1121a894d0ce88439fe3e3b3e48c7543b2a4479eb99c2bd/pydantic_core-2.33.2-cp313-cp313-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:331e9f25ed3fd8f2f3b4b768df41a4be" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/04/8f/2551964ef045669801675f1cfc3b0d74147f4901c3ffa42be2ddb1f0efc4/pydantic_core-2.33.2-cp313-cp313-musllinux_1_1_aarch64.whl", hash = "md5:050299b3177b5f485e0d8c770d14cdae" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/26/bd/d9602777e77fc6dbb0c7db9ad356e9a985825547dce5ad1d30ee04903918/pydantic_core-2.33.2-cp313-cp313-musllinux_1_1_armv7l.whl", hash = "md5:b6011bbc001ca03bf56d3f89dbf50170" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/42/db/0e950daa7e2230423ab342ae918a794964b053bec24ba8af013fc7c94846/pydantic_core-2.33.2-cp313-cp313-musllinux_1_1_x86_64.whl", hash = "md5:22a9772596fd95977066dbcac711cb72" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/58/4d/4f937099c545a8a17eb52cb67fe0447fd9a373b348ccfa9a87f141eeb00f/pydantic_core-2.33.2-cp313-cp313-win32.whl", hash = "md5:4482fb6dec1266664f813d46797aeb5b" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a0/75/4a0a9bac998d78d889def5e4ef2b065acba8cae8c93696906c3a91f310ca/pydantic_core-2.33.2-cp313-cp313-win_amd64.whl", hash = "md5:95ca174457a5c31938edd211288c51dc" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/f9/86/1beda0576969592f1497b4ce8e7bc8cbdf614c352426271b1b10d5f0aa64/pydantic_core-2.33.2-cp313-cp313-win_arm64.whl", hash = "md5:a2c17a55c46cbf30c1f02d25085e28ed" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a4/7d/e09391c2eebeab681df2b74bfe6c43422fffede8dc74187b2b0bf6fd7571/pydantic_core-2.33.2-cp313-cp313t-macosx_11_0_arm64.whl", hash = "md5:c8953447a50f93bc368636c8a0274131" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/f1/3d/847b6b1fed9f8ed3bb95a9ad04fbd0b212e832d4f0f50ff4d9ee5a9f15cf/pydantic_core-2.33.2-cp313-cp313t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:dc7c701fac8590a34fdae1f527273f38" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/6f/9a/e73262f6c6656262b5fdd723ad90f518f579b7bc8622e43a942eec53c938/pydantic_core-2.33.2-cp313-cp313t-win_amd64.whl", hash = "md5:0f9d687bebaec9207c1967e018045917" },
+]
+
+[[package]]
+name = "pydantic-settings"
+version = "2.10.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "pydantic" },
+    { name = "python-dotenv" },
+    { name = "typing-inspection" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/68/85/1ea668bbab3c50071ca613c6ab30047fb36ab0da1b92fa8f17bbc38fd36c/pydantic_settings-2.10.1.tar.gz", hash = "md5:9ae7af43eead1edfe978e2e94f6c2c86" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/58/f0/427018098906416f580e3cf1366d3b1abfb408a0652e9f31600c24a1903c/pydantic_settings-2.10.1-py3-none-any.whl", hash = "md5:9cd778ce7ee18e05d97688ab1a03d66e" },
+]
+
+[[package]]
+name = "python-dotenv"
+version = "1.1.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/f6/b0/4bc07ccd3572a2f9df7e6782f52b0c6c90dcbb803ac4a167702d7d0dfe1e/python_dotenv-1.1.1.tar.gz", hash = "md5:b3e9652d1974f8c7574c43f719799f3a" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/5f/ed/539768cf28c661b5b068d66d96a2f155c4971a5d55684a514c1a0e0dec2f/python_dotenv-1.1.1-py3-none-any.whl", hash = "md5:77e78e93bef0083c36ea3d25405300c0" },
+]
+
+[[package]]
+name = "python-multipart"
+version = "0.0.20"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/f3/87/f44d7c9f274c7ee665a29b885ec97089ec5dc034c7f3fafa03da9e39a09e/python_multipart-0.0.20.tar.gz", hash = "md5:fa3ee0a8ee83e24b66ab40a841922244" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/45/58/38b5afbc1a800eeea951b9285d3912613f2603bdf897a4ab0f4bd7f405fc/python_multipart-0.0.20-py3-none-any.whl", hash = "md5:c5c02d5b39ca66cafdbf2b8265a611ba" },
+]
+
+[[package]]
+name = "pywin32"
+version = "311"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e7/ab/01ea1943d4eba0f850c3c61e78e8dd59757ff815ff3ccd0a84de5f541f42/pywin32-311-cp312-cp312-win32.whl", hash = "md5:b4dca05d7c714604e9f1ea9327b2d82f" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d1/a8/a0e8d07d4d051ec7502cd58b291ec98dcc0c3fff027caad0470b72cfcc2f/pywin32-311-cp312-cp312-win_amd64.whl", hash = "md5:546327260b1dc4cfe16fd91fe3bd64df" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ba/3a/2ae996277b4b50f17d61f0603efd8253cb2d79cc7ae159468007b586396d/pywin32-311-cp312-cp312-win_arm64.whl", hash = "md5:d88ab5bd41a77104c35c4e3d52fec901" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a5/be/3fd5de0979fcb3994bfee0d65ed8ca9506a8a1260651b86174f6a86f52b3/pywin32-311-cp313-cp313-win32.whl", hash = "md5:fb28c943f81614971abdb229509c54c2" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e3/28/e0a1909523c6890208295a29e05c2adb2126364e289826c0a8bc7297bd5c/pywin32-311-cp313-cp313-win_amd64.whl", hash = "md5:105c1e0ada3ce7ecf52b0dc31112e691" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/04/bf/90339ac0f55726dce7d794e6d79a18a91265bdf3aa70b6b9ca52f35e022a/pywin32-311-cp313-cp313-win_arm64.whl", hash = "md5:370a495fb5ed6a44064944b2f9d3a1dc" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c9/31/097f2e132c4f16d99a22bfb777e0fd88bd8e1c634304e102f313af69ace5/pywin32-311-cp314-cp314-win32.whl", hash = "md5:a1bb24160d3519bec3c1f96e1490f417" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/90/4b/07c77d8ba0e01349358082713400435347df8426208171ce297da32c313d/pywin32-311-cp314-cp314-win_amd64.whl", hash = "md5:91216bda95a4333aa4573fa1b4bfb8c8" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c0/d2/21af5c535501a7233e734b8af901574572da66fcc254cb35d0609c9080dd/pywin32-311-cp314-cp314-win_arm64.whl", hash = "md5:07f6514f3acfa64b156c069cf657ef0d" },
+]
+
+[[package]]
+name = "referencing"
+version = "0.36.2"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "attrs" },
+    { name = "rpds-py" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/2f/db/98b5c277be99dd18bfd91dd04e1b759cad18d1a338188c936e92f921c7e2/referencing-0.36.2.tar.gz", hash = "md5:9d116186b2c5225c4e55254b94b2cd8e" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c1/b1/3baf80dc6d2b7bc27a95a67752d0208e410351e3feb4eb78de5f77454d8d/referencing-0.36.2-py3-none-any.whl", hash = "md5:d531b05b57e25723830b8f1b7e7e3644" },
+]
+
+[[package]]
+name = "rpds-py"
+version = "0.27.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/e9/dd/2c0cbe774744272b0ae725f44032c77bdcab6e8bcf544bffa3b6e70c8dba/rpds_py-0.27.1.tar.gz", hash = "md5:41581e4b264e630e9d87f1793666a164" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/bd/fe/38de28dee5df58b8198c743fe2bea0c785c6d40941b9950bac4cdb71a014/rpds_py-0.27.1-cp312-cp312-macosx_10_12_x86_64.whl", hash = "md5:e62e4163ef87a808a6965d22a3bc5bd0" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/7c/9a/4b6c7eedc7dd90986bf0fab6ea2a091ec11c01b15f8ba0a14d3f80450468/rpds_py-0.27.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "md5:130aad9cbf5a62899dad39552b659c78" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/6f/0e/e650e1b81922847a09cca820237b0edee69416a01268b7754d506ade11ad/rpds_py-0.27.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:2e5fb6e1b81cb3fed4f4366bfd20255d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/1b/ea/b306067a712988e2bff00dcc7c8f31d26c29b6d5931b461aa4b60a013e33/rpds_py-0.27.1-cp312-cp312-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:7f80b35d40a6c1591d9ab5a788938e5a" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/2c/0a/26dc43c8840cb8fe239fe12dbc8d8de40f2365e838f3d395835dde72f0e5/rpds_py-0.27.1-cp312-cp312-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:b08c67e9e7161f416c4a73d30d7cb7eb" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/22/14/c85e8127b573aaf3a0cbd7fbb8c9c99e735a4a02180c84da2a463b766e9e/rpds_py-0.27.1-cp312-cp312-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:ff880a3869331f4ae7183704f9e4fbd1" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ed/7b/8f4fee9ba1fb5ec856eb22d725a4efa3deb47f769597c809e03578b0f9d9/rpds_py-0.27.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:ea9084c98c21588497c476abc5354e5d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/86/47/28fa6d60f8b74fcdceba81b272f8d9836ac0340570f68f5df6b41838547b/rpds_py-0.27.1-cp312-cp312-manylinux_2_31_riscv64.whl", hash = "md5:0301d008fa7a7ee9d43491756a848a58" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d0/fd/c5987b5e054548df56953a21fe2ebed51fc1ec7c8f24fd41c067b68c4a0a/rpds_py-0.27.1-cp312-cp312-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:7e33f9c15cb3994acdd08b90ac7b96be" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ac/ba/3c4978b54a73ed19a7d74531be37a8bcc542d917c770e14d372b8daea186/rpds_py-0.27.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "md5:771aba2d252e60d5c0421a32c2f3b08e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/b5/6c/6943a91768fec16db09a42b08644b960cff540c66aab89b74be6d4a144ba/rpds_py-0.27.1-cp312-cp312-musllinux_1_2_i686.whl", hash = "md5:b1daa96ef1e96356a6a0883513180d22" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/11/73/9d7a8f4be5f4396f011a6bb7a19fe26303a0dac9064462f5651ced2f572f/rpds_py-0.27.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "md5:3e298e501f2f4bdc15fc4e5ed0ee5483" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/6e/96/6772cbfa0e2485bcceef8071de7821f81aeac8bb45fbfd5542a3e8108165/rpds_py-0.27.1-cp312-cp312-win32.whl", hash = "md5:ddacec67d29a5cb12f4c2daa421b6df7" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/67/b6/c82f0faa9af1c6a64669f73a17ee0eeef25aff30bb9a1c318509efe45d84/rpds_py-0.27.1-cp312-cp312-win_amd64.whl", hash = "md5:fef3c60f2f18447163c0c9eb70eb2176" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e1/96/2817b44bd2ed11aebacc9251da03689d56109b9aba5e311297b6902136e2/rpds_py-0.27.1-cp312-cp312-win_arm64.whl", hash = "md5:4a4c3373527c9f714e02c30920c6bffb" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/cc/77/610aeee8d41e39080c7e14afa5387138e3c9fa9756ab893d09d99e7d8e98/rpds_py-0.27.1-cp313-cp313-macosx_10_12_x86_64.whl", hash = "md5:421816e2134a68bca94c934687bbd58c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3a/fc/c43765f201c6a1c60be2043cbdb664013def52460a4c7adace89d6682bf4/rpds_py-0.27.1-cp313-cp313-macosx_11_0_arm64.whl", hash = "md5:d4b5336f2e431dc306de064aca174ff8" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/20/42/ee2b2ca114294cd9847d0ef9c26d2b0851b2e7e00bf14cc4c0b581df0fc3/rpds_py-0.27.1-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:17a621291089150b7f91286b98b48793" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/fd/e8/1e430fe311e4799e02e2d1af7c765f024e95e17d651612425b226705f910/rpds_py-0.27.1-cp313-cp313-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:b461ccf19f9b01e2594da03411b3a821" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/82/95/9dc227d441ff2670651c27a739acb2535ccaf8b351a88d78c088965e5996/rpds_py-0.27.1-cp313-cp313-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:eb3e7485d8d6b741c2546072f743ddf5" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/87/01/a670c232f401d9ad461d9a332aa4080cd3cb1d1df18213dbd0d2a6a7ab51/rpds_py-0.27.1-cp313-cp313-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:bfec58f50fa1276ee197dff64566d728" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/03/36/0a14aebbaa26fe7fab4780c76f2239e76cc95a0090bdb25e31d95c492fcd/rpds_py-0.27.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:ec3d8155b69a99c2f432b56e11b56d5f" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3b/03/8c897fb8b5347ff6c1cc31239b9611c5bf79d78c984430887a353e1409a1/rpds_py-0.27.1-cp313-cp313-manylinux_2_31_riscv64.whl", hash = "md5:f46c630165b4cdafcc9d460ccb74855a" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/da/07/88c60edc2df74850d496d78a1fdcdc7b54360a7f610a4d50008309d41b94/rpds_py-0.27.1-cp313-cp313-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:1e9ecf9476b4ec353087f0de36c4e8bd" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/6b/86/5f4c707603e41b05f191a749984f390dabcbc467cf833769b47bf14ba04f/rpds_py-0.27.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "md5:2f385a923a9bbbb4aac27bfaff22da78" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/b2/92/3c0cb2492094e3cd9baf9e49bbb7befeceb584ea0c1a8b5939dca4da12e5/rpds_py-0.27.1-cp313-cp313-musllinux_1_2_i686.whl", hash = "md5:44caa14468530f67d522bd3c7d7b7462" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/10/bb/82e64fbb0047c46a168faa28d0d45a7851cd0582f850b966811d30f67ad8/rpds_py-0.27.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "md5:cd9ed9b9ffbf0235dd28a2f1c273d1c8" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/00/95/3c863973d409210da7fb41958172c6b7dbe7fc34e04d3cc1f10bb85e979f/rpds_py-0.27.1-cp313-cp313-win32.whl", hash = "md5:a2fc5f685ed8a3a858d4c0b1a1f7eb32" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ce/2c/5867b14a81dc217b56d95a9f2a40fdbc56a1ab0181b80132beeecbd4b2d6/rpds_py-0.27.1-cp313-cp313-win_amd64.whl", hash = "md5:210cab30ceb3e755393c4521e4b96c93" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c7/78/3958f3f018c01923823f1e47f1cc338e398814b92d83cd278364446fac66/rpds_py-0.27.1-cp313-cp313-win_arm64.whl", hash = "md5:99289a98efb6c1b0eff8cd7006b28ccf" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/01/76/1cdf1f91aed5c3a7bf2eba1f1c4e4d6f57832d73003919a20118870ea659/rpds_py-0.27.1-cp313-cp313t-macosx_10_12_x86_64.whl", hash = "md5:dd2f9f9f2fb5fa5ee6d77007f118a42c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c3/6f/bf142541229374287604caf3bb2a4ae17f0a580798fd72d3b009b532db4e/rpds_py-0.27.1-cp313-cp313t-macosx_11_0_arm64.whl", hash = "md5:14089b6b2f1df5916db712ded72c2142" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/1a/77/355b1c041d6be40886c44ff5e798b4e2769e497b790f0f7fd1e78d17e9a8/rpds_py-0.27.1-cp313-cp313t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:4e03a87948831a2dd8b45cd7b204021a" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d6/a4/d9cef5c3946ea271ce2243c51481971cd6e34f21925af2783dd17b26e815/rpds_py-0.27.1-cp313-cp313t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:61b4342f2ef7aa8a558b79633ccaf8f4" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3a/06/005106a7b8c6c1a7e91b73169e49870f4af5256119d34a361ae5240a0c1d/rpds_py-0.27.1-cp313-cp313t-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:08f091355e2724038d5ec233631a508a" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e5/3e/50fb1dac0948e17a02eb05c24510a8fe12d5ce8561c6b7b7d1339ab7ab9c/rpds_py-0.27.1-cp313-cp313t-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:cf30d5409b5d1cbf1d7b3a1e631fae41" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/cb/b0/f4e224090dc5b0ec15f31a02d746ab24101dd430847c4d99123798661bfc/rpds_py-0.27.1-cp313-cp313t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:a3c44ed6082b5e23f9e358a4f8960a23" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/54/77/ac339d5f82b6afff1df8f0fe0d2145cc827992cb5f8eeb90fc9f31ef7a63/rpds_py-0.27.1-cp313-cp313t-manylinux_2_31_riscv64.whl", hash = "md5:47f0c86c5af4a3850bf74ecbb68624f2" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d6/29/3e1c255eee6ac358c056a57d6d6869baa00a62fa32eea5ee0632039c50a3/rpds_py-0.27.1-cp313-cp313t-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:1684a5e8bf67ea47836386d6c2d73076" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3f/db/6d498b844342deb3fa1d030598db93937a9964fcf5cb4da4feb5f17be34b/rpds_py-0.27.1-cp313-cp313t-musllinux_1_2_aarch64.whl", hash = "md5:42e3a396717174646d275e5c0522e035" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/60/f3/690dd38e2310b6f68858a331399b4d6dbb9132c3e8ef8b4333b96caf403d/rpds_py-0.27.1-cp313-cp313t-musllinux_1_2_i686.whl", hash = "md5:66eb103c1efdf61877fd32dd316b7b71" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/86/e3/84507781cccd0145f35b1dc32c72675200c5ce8d5b30f813e49424ef68fc/rpds_py-0.27.1-cp313-cp313t-musllinux_1_2_x86_64.whl", hash = "md5:4642c63016038c46895d61633dd10100" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e5/ee/375469849e6b429b3516206b4580a79e9ef3eb12920ddbd4492b56eaacbe/rpds_py-0.27.1-cp313-cp313t-win32.whl", hash = "md5:c1b8a10e50ca26d04b39aea0b33b739e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/21/87/3fc94e47c9bd0742660e84706c311a860dcae4374cf4a03c477e23ce605a/rpds_py-0.27.1-cp313-cp313t-win_amd64.whl", hash = "md5:bb4f2394e48b47cc8a5eca6648a620b2" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/70/36/b6e6066520a07cf029d385de869729a895917b411e777ab1cde878100a1d/rpds_py-0.27.1-cp314-cp314-macosx_10_12_x86_64.whl", hash = "md5:11496dcebb9493b0e083ea10ffbafa8e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/af/07/b4646032e0dcec0df9c73a3bd52f63bc6c5f9cda992f06bd0e73fe3fbebd/rpds_py-0.27.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "md5:f3b78437646c1eebb19a6b5589266e8d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/b0/16/2f1003ee5d0af4bcb13c0cf894957984c32a6751ed7206db2aee7379a55e/rpds_py-0.27.1-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:86b33daca33bc048a886cdbb9d349198" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/05/cd/7eb6dd7b232e7f2654d03fa07f1414d7dfc980e82ba71e40a7c46fd95484/rpds_py-0.27.1-cp314-cp314-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:66333a74e2cedc9e1f33f820c0d1b501" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/20/51/5829afd5000ec1cb60f304711f02572d619040aa3ec033d8226817d1e571/rpds_py-0.27.1-cp314-cp314-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:b70b5db389486b4a61dc3cbe7d7faf96" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/05/2c/30eebca20d5db95720ab4d2faec1b5e4c1025c473f703738c371241476a2/rpds_py-0.27.1-cp314-cp314-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:cb7785268ac99326796c6c69fe572fae" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/90/1a/cdb5083f043597c4d4276eae4e4c70c55ab5accec078da8611f24575a367/rpds_py-0.27.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:662de1161c080400e261ba80a29b2e4e" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/7c/92/cf786a15320e173f945d205ab31585cc43969743bb1a48b6888f7a2b0a2d/rpds_py-0.27.1-cp314-cp314-manylinux_2_31_riscv64.whl", hash = "md5:ffd1c94c4230d3ab1dc919b80f9fb0e3" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/33/5c/85ee16df5b65063ef26017bef33096557a4c83fbe56218ac7cd8c235f16d/rpds_py-0.27.1-cp314-cp314-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:fb98ea850259cfc06da0c04ac6ecdae0" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/4b/8e/1c2741307fcabd1a334ecf008e92c4f47bb6f848712cf15c923becfe82bb/rpds_py-0.27.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "md5:f44100d165582572870d81ce9849b60d" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/04/03/5159321baae9b2222442a70c1f988cbbd66b9be0675dd3936461269be360/rpds_py-0.27.1-cp314-cp314-musllinux_1_2_i686.whl", hash = "md5:10da4940318218fd39e216cd6ec54c0a" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ff/39/c09fd1ad28b85bc1d4554a8710233c9f4cefd03d7717a1b8fbfd171d1167/rpds_py-0.27.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "md5:52aae53c17f2f44e6b174605642f6741" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c5/d6/99228e6bbcf4baa764b18258f519a9035131d91b538d4e0e294313462a98/rpds_py-0.27.1-cp314-cp314-win32.whl", hash = "md5:687848767771f5a778fca2ed877d0a9c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/be/07/c802bc6b8e95be83b79bdf23d1aa61d68324cb1006e245d6c58e959e314d/rpds_py-0.27.1-cp314-cp314-win_amd64.whl", hash = "md5:a8bbe34c4fb82622fa02d37030ac14b5" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c8/89/3e1b1c16d4c2d547c5717377a8df99aee8099ff050f87c45cb4d5fa70891/rpds_py-0.27.1-cp314-cp314-win_arm64.whl", hash = "md5:5aa90c2e70a5e91b340ddbb852d17c9c" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/62/7e/dc7931dc2fa4a6e46b2a4fa744a9fe5c548efd70e0ba74f40b39fa4a8c10/rpds_py-0.27.1-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "md5:8a147e7f184791153d876ebb3317f6bc" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e6/22/4af76ac4e9f336bfb1a5f240d18a33c6b2fcaadb7472ac7680576512b49a/rpds_py-0.27.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "md5:a919ff2d89107ab0be08d665b2fe0d24" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/1c/15/2a7c619b3c2272ea9feb9ade67a45c40b3eeb500d503ad4c28c395dc51b4/rpds_py-0.27.1-cp314-cp314t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "md5:9a0e03d63858c05f44ed8278f5baba95" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/a2/7d/4c6d243ba4a3057e994bb5bedd01b5c963c12fe38dde707a52acdb3849e7/rpds_py-0.27.1-cp314-cp314t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "md5:1c4de9ed941c2db14ee99fed00514640" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/b4/71/b19401a909b83bcd67f90221330bc1ef11bc486fe4e04c24388d28a618ae/rpds_py-0.27.1-cp314-cp314t-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "md5:c6f205cc69cafe8ac36921e0d0bee1ea" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e4/44/1a3b9715c0455d2e2f0f6df5ee6d6f5afdc423d0773a8a682ed2b43c566c/rpds_py-0.27.1-cp314-cp314t-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "md5:9d19a8ae27d676d24593c1380ac45bab" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/1c/4b/fb6c4f14984eb56673bc868a66536f53417ddb13ed44b391998100a06a96/rpds_py-0.27.1-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "md5:7c0297c8726784a77f965ed945a28922" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/c0/56/d5265d2d28b7420d7b4d4d85cad8ef891760f5135102e60d5c970b976e41/rpds_py-0.27.1-cp314-cp314t-manylinux_2_31_riscv64.whl", hash = "md5:d9b419aafc9b4eb33a1aba2ae1b1365b" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/8f/e9/9f5fc70164a569bdd6ed9046486c3568d6926e3a49bdefeeccfb18655875/rpds_py-0.27.1-cp314-cp314t-manylinux_2_5_i686.manylinux1_i686.whl", hash = "md5:579c309311177ea734913af851b14664" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/d4/64/56dd03430ba491db943a81dcdef115a985aac5f44f565cd39a00c766d45c/rpds_py-0.27.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "md5:eee78f0f7541e03b51489036c0e37623" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/3f/36/92cc885a3129993b1d963a2a42ecf64e6a8e129d2c7cc980dbeba84e55fb/rpds_py-0.27.1-cp314-cp314t-musllinux_1_2_i686.whl", hash = "md5:e205364091d0ca0406dc250fadb9ad14" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/dd/10/6b283707780a81919f71625351182b4f98932ac89a09023cb61865136244/rpds_py-0.27.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "md5:45f4cb3017dbef144bef89c16a580c68" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/04/2e/30b5ea18c01379da6272a92825dd7e53dc9d15c88a19e97932d35d430ef7/rpds_py-0.27.1-cp314-cp314t-win32.whl", hash = "md5:1a44fc2748d12038271fd4b4c70b857b" },
+    { url = "https://build.hubteam.com/pypi-mirror/packages/32/7d/97119da51cb1dd3f2f3c0805f155a3aa4a95fa44fe7d78ae15e69edf4f34/rpds_py-0.27.1-cp314-cp314t-win_amd64.whl", hash = "md5:6efcaa018e0f8c1317ee26e3dce57a28" },
+]
+
+[[package]]
+name = "sniffio"
+version = "1.3.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/a2/87/a6771e1546d97e7e041b6ae58d80074f81b7d5121207425c964ddf5cfdbd/sniffio-1.3.1.tar.gz", hash = "md5:1673edc4dfeb739130a87bcd7b477864" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl", hash = "md5:995b1c07546ce03df296f3161a60fc4b" },
+]
+
+[[package]]
+name = "sse-starlette"
+version = "3.0.2"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "anyio" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/42/6f/22ed6e33f8a9e76ca0a412405f31abb844b779d52c5f96660766edcd737c/sse_starlette-3.0.2.tar.gz", hash = "md5:8b30fb9cd04490f49df810f49f40fa09" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ef/10/c78f463b4ef22eef8491f218f692be838282cd65480f6e423d7730dfd1fb/sse_starlette-3.0.2-py3-none-any.whl", hash = "md5:91cc7132614c0ff449f0186dfd28bed7" },
+]
+
+[[package]]
+name = "starlette"
+version = "0.47.3"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "anyio" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/15/b9/cc3017f9a9c9b6e27c5106cc10cc7904653c3eec0729793aec10479dd669/starlette-0.47.3.tar.gz", hash = "md5:5ae93b12a6b5527fc97c5ba3921bc552" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/ce/fd/901cfa59aaa5b30a99e16876f11abe38b59a1a2c51ffb3d7142bb6089069/starlette-0.47.3-py3-none-any.whl", hash = "md5:5c955e7e1a89f864fa79403098dbe0f9" },
+]
+
+[[package]]
+name = "typing-extensions"
+version = "4.15.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/72/94/1a15dd82efb362ac84269196e94cf00f187f7ed21c242792a923cdb1c61f/typing_extensions-4.15.0.tar.gz", hash = "md5:079e529d0b271647f3ec2720aee8fc65" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl", hash = "md5:1394f56d85d87540f7907680572797e1" },
+]
+
+[[package]]
+name = "typing-inspection"
+version = "0.4.1"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/f8/b1/0c11f5058406b3af7609f121aaa6b609744687f1d158b3c3a5bf4cc94238/typing_inspection-0.4.1.tar.gz", hash = "md5:d451e03d8eac368f7af674f95db586f0" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/17/69/cd203477f944c353c31bade965f880aa1061fd6bf05ded0726ca845b6ff7/typing_inspection-0.4.1-py3-none-any.whl", hash = "md5:002cfda2b7db5c036cf95711614d76be" },
+]
+
+[[package]]
+name = "uvicorn"
+version = "0.37.0"
+source = { registry = "https://private.hubteam.com/pypi/simple/" }
+dependencies = [
+    { name = "click" },
+    { name = "h11" },
+]
+sdist = { url = "https://build.hubteam.com/pypi-mirror/packages/71/57/1616c8274c3442d802621abf5deb230771c7a0fec9414cb6763900eb3868/uvicorn-0.37.0.tar.gz", hash = "md5:21c0c2aa9aa90950e4bdda1ab365f0b9" }
+wheels = [
+    { url = "https://build.hubteam.com/pypi-mirror/packages/85/cd/584a2ceb5532af99dd09e50919e3615ba99aa127e9850eafe5f31ddfdb9a/uvicorn-0.37.0-py3-none-any.whl", hash = "md5:f7d41a45ea2984a6d3702298eacef816" },
+]
